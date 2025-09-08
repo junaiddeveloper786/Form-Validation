@@ -1,0 +1,94 @@
+body.dark {
+  background-color: #121212;
+  color: #fff;
+}
+
+.form-container {
+  max-width: 500px;
+  margin: 60px auto;
+  background-color: #fff;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+body.dark .form-container {
+  background-color: #1e1e1e;
+}
+
+.error {
+  color: red;
+  font-size: 0.875rem;
+}
+
+#successMessage {
+  margin-top: 15px;
+  font-weight: bold;
+  text-align: center;
+  color: green;
+}
+
+.theme-toggle {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+}
+
+.fullscreen-message {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: #121212;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+  padding: 20px;
+}
+
+.fade-in {
+  animation: fadeIn 1s ease-in forwards;
+  opacity: 0;
+}
+
+@keyframes fadeIn {
+  to {
+    opacity: 1;
+  }
+}
+
+#countdownContainer {
+  margin-top: 20px;
+  position: relative;
+  width: 160px;
+  height: 160px;
+  margin-inline: auto;
+}
+
+#countdownNumber {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 32px;
+  font-weight: bold;
+  color: #0d6efd;
+}
+
+svg circle {
+  fill: none;
+  stroke: #0d6efd;
+  stroke-width: 8;
+  stroke-dasharray: 440;
+  stroke-dashoffset: 0;
+  animation: countdownAnimation 15s linear forwards;
+}
+
+@keyframes countdownAnimation {
+  to {
+    stroke-dashoffset: 440;
+  }
+}
